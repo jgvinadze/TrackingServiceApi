@@ -1,0 +1,11 @@
+@TrackingServiceApi_HostAddress = http://localhost:5177
+
+GET {{TrackingServiceApi_HostAddress}}/Tracking/
+Accept: application/json
+
+###
+
+GET {{TrackingServiceApi_HostAddress}}/Tracking/1
+Accept: application/json
+
+###
